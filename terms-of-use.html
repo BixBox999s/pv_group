@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Điều Khoản Sử Dụng (Terms of Use) - Phuong Viet Group Company Limited</title>
+  <meta name="description" content="Điều khoản sử dụng website và ứng dụng của Phuong Viet Group Company Limited: quyền sử dụng, đăng ký, thanh toán, bản quyền và liên hệ hỗ trợ." />
+  <link rel="canonical" href="https://phuongvietgroup.vn/terms-of-use.html">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* ==================== RESET & VARIABLES ==================== */
+    :root {
+      --primary: #0ea5e9;         /* Ice Blue */
+      --primary-dark: #0284c7;    /* Deep Blue */
+      --primary-light: #38bdf8;   /* Light Sky Blue */
+      --secondary: #0f172a;       /* Dark Navy */
+      --accent: #10b981;          /* Emerald Green (Eco/Food Safe) */
+      --dark-card: #1e293b;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --bg-light: #f8fafc;
+      --bg-white: #ffffff;
+      --bg-ice: rgba(240, 249, 255, 0.75);
+      --border-color: #e2e8f0;
+      --shadow-sm: 0 4px 6px -1px rgba(14, 165, 233, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 20px 35px -5px rgba(14, 165, 233, 0.12);
+      --radius-sm: 8px;
+      --radius: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Scrollbar Style */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--primary-light);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--primary-dark);
+    }
+
+    /* ==================== BUTTONS ==================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 30px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 100%;
+      transition: var(--transition);
+      z-index: -1;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #fff;
+      box-shadow: 0 8px 24px -4px rgba(14, 165, 233, 0.4);
+    }
+    .btn-primary::before {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px -4px rgba(14, 165, 233, 0.55);
+      color: #fff;
+    }
+    .btn-primary:hover::before {
+      width: 100%;
+    }
+
+    /* ==================== HEADER & NAVBAR ==================== */
+    .top-bar {
+      background: #090f1e;
+      color: #94a3b8;
+      font-size: 0.85rem;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .top-info {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .top-info span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .top-info i {
+      color: var(--primary);
+    }
+
+    .top-social {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .top-social a {
+      color: #94a3b8;
+    }
+    .top-social a:hover {
+      color: var(--primary);
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+      transition: var(--transition);
+    }
+    .header.scrolled {
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: var(--shadow-md);
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 85px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--secondary);
+      letter-spacing: -0.5px;
+    }
+
+    .brand-logo .logo-container {
+      width: 48px;
+      height: 48px;
+      background: #fff;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 4px 10px rgba(14, 165, 233, 0.1);
+    }
+    .brand-logo .logo-container img {
+      max-height: 38px;
+      object-fit: contain;
+    }
+
+    .brand-logo span {
+      color: var(--primary-dark);
+      font-weight: 800;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      font-weight: 600;
+      color: var(--secondary);
+      font-size: 0.95rem;
+      position: relative;
+      padding: 6px 0;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 3px;
+      border-radius: 99px;
+      background: var(--primary-dark);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-dark);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-toggle {
+      display: none;
+      font-size: 1.6rem;
+      cursor: pointer;
+      color: var(--secondary);
+      transition: var(--transition);
+    }
+    .nav-toggle:hover {
+      color: var(--primary-dark);
+    }
+
+    /* ==================== PRIVACY POLICY CONTENT SECTION ==================== */
+    .terms-header {
+      background: linear-gradient(135deg, #020617 0%, #0b1e36 50%, #030712 100%);
+      color: #fff;
+      padding: 60px 0;
+      text-align: center;
+      position: relative;
+    }
+    .terms-header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    .terms-header h1 span {
+      background: linear-gradient(90deg, #38bdf8, #0ea5e9, #00f2fe);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    .terms-section {
+      padding: 60px 0 100px;
+      background: var(--bg-light);
+    }
+    
+    .terms-card {
+      background: #ffffff;
+      padding: 45px;
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-color);
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .lang-switcher-container {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 35px;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 20px;
+    }
+
+    .lang-btn {
+      padding: 10px 22px;
+      border-radius: 99px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--primary-dark);
+      color: #ffffff;
+      border-color: var(--primary-dark);
+      box-shadow: 0 6px 16px rgba(14, 165, 233, 0.25);
+    }
+
+    .terms-body {
+      font-size: 0.98rem;
+      color: var(--text-main);
+    }
+
+    .terms-body h2 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--secondary);
+      margin-top: 35px;
+      margin-bottom: 15px;
+      border-left: 4px solid var(--primary-dark);
+      padding-left: 14px;
+      line-height: 1.3;
+    }
+
+    .terms-body p {
+      margin-bottom: 16px;
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    .terms-body ul {
+      margin-bottom: 20px;
+      padding-left: 20px;
+      list-style: disc;
+    }
+
+    .terms-body ul li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    .terms-body a {
+      color: var(--primary-dark);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .terms-body a:hover {
+      color: var(--primary);
+    }
+
+    .meta-info {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: -10px;
+      margin-bottom: 30px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .meta-info span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .meta-info i {
+      color: var(--primary-dark);
+    }
+
+    .contact-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 0.95rem;
+    }
+
+    .contact-table th, .contact-table td {
+      border: 1px solid var(--border-color);
+      padding: 12px 16px;
+      text-align: left;
+    }
+
+    .contact-table th {
+      background-color: var(--bg-light);
+      font-weight: 700;
+      color: var(--secondary);
+      width: 30%;
+    }
+
+    .contact-table td {
+      color: var(--text-main);
+    }
+
+    .terms-body, .contact-table { overflow-wrap: anywhere; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--primary-dark); outline-offset: 4px; }
+    @media (max-width: 480px) {
+      .brand-logo { font-size: 1rem; gap: 8px; }
+      .container { padding-left: 16px; padding-right: 16px; }
+      .contact-table th, .contact-table td { padding: 10px; font-size: 0.85rem; }
+      .terms-body p { text-align: left; }
+    }
+
+    /* Hide language content classes */
+    .lang-content {
+      display: none;
+    }
+    
+    .lang-content.active {
+      display: block;
+    }
+
+    /* ==================== FOOTER ==================== */
+    .footer {
+      background: #080d1a;
+      color: #94a3b8;
+      padding: 80px 0 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.25fr;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .footer-col h5 {
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul a {
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    .footer-col ul a:hover {
+      color: #fff;
+      padding-left: 6px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 30px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    /* ==================== CLIENT WIDGET (ZALO & PHONE BAR) ==================== */
+    .contact-widget-container {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .widget-btn {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.5rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+      transition: var(--transition);
+      position: relative;
+      cursor: pointer;
+    }
+    .widget-btn:hover {
+      transform: scale(1.1);
+    }
+    .widget-btn.zalo {
+      background: #0068ff;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .widget-btn.phone {
+      background: var(--accent);
+      animation: pulsePhone 2s infinite;
+    }
+    .widget-btn span {
+      position: absolute;
+      right: 68px;
+      background: var(--secondary);
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(10px);
+      pointer-events: none;
+      transition: var(--transition);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .widget-btn:hover span {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    @keyframes pulsePhone {
+      0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6); }
+      70% { box-shadow: 0 0 0 15px rgba(16, 185, 129, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+
+    /* Sticky Bottom Bar for Mobile */
+    .mobile-bottom-bar {
+      display: none;
+    }
+
+    /* ==================== RESPONSIVE DESIGN ==================== */
+    @media (max-width: 992px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .terms-card {
+        padding: 30px 20px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        flex-direction: column;
+        padding: 30px 24px;
+        box-shadow: var(--shadow-md);
+        border-bottom: 2px solid var(--border-color);
+        gap: 20px;
+      }
+      .nav-links.active {
+        display: flex;
+      }
+      .nav-toggle {
+        display: block;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .terms-header h1 {
+        font-size: 2rem;
+      }
+
+      /* Native feeling bottom sticky bar for mobile */
+      .contact-widget-container {
+        display: none;
+      }
+      .mobile-bottom-bar {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        border-top: 1px solid #e2e8f0;
+        box-shadow: 0 -4px 15px rgba(0,0,0,0.06);
+        z-index: 1000;
+        padding: 8px;
+        gap: 8px;
+        padding-bottom: calc(8px + env(safe-area-inset-bottom));
+      }
+      .mobile-bottom-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        color: var(--secondary);
+        font-weight: 700;
+        font-size: 0.68rem;
+        text-align: center;
+        min-height: 52px;
+        border-radius: 12px;
+        background: #ffffff;
+        border: 1px solid #f1f5f9;
+        transition: var(--transition);
+      }
+      .mobile-bottom-btn.phone-btn {
+        color: var(--accent);
+        border-color: rgba(16, 185, 129, 0.15);
+        background: rgba(16, 185, 129, 0.02);
+      }
+      .mobile-bottom-btn.zalo-btn {
+        color: #0068ff;
+        border-color: rgba(0, 104, 255, 0.15);
+        background: rgba(0, 104, 255, 0.02);
+      }
+      .mobile-bottom-btn i {
+        font-size: 1.25rem;
+      }
+      body {
+        padding-bottom: 75px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-info">
+        <span><i class="fa-solid fa-phone"></i> Hotline Đà Nẵng: (0236) 3771 789 / 0924.711.789</span>
+        <span><i class="fa-solid fa-location-dot"></i> Trụ sở chính: 242/17 Điện Biên Phủ, Q. Thanh Khê, Đà Nẵng</span>
+      </div>
+      <div class="top-social">
+        <a href="https://www.facebook.com/pvgroup/" target="_blank" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://zalo.me/0924711789" target="_blank" title="Zalo"><i class="fa-solid fa-comment-dots"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="header" id="mainHeader">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-container">
+          <img src="https://logo.trangvangvietnam.com/L39577145700.gif" alt="Phương Việt Group Logo">
+        </div>
+        PHƯƠNG VIỆT <span>GROUP</span>
+      </a>
+      
+      <nav class="nav-links" id="navMenu">
+        <a href="index.html#about">Về chúng tôi</a>
+        <a href="index.html#products">Sản phẩm</a>
+        <a href="index.html#solutions">Ứng dụng</a>
+        <a href="index.html#why-us">Thế mạnh</a>
+        <a href="index.html#contact">Liên hệ</a>
+        <a href="index.html#contact" class="btn btn-primary" style="padding: 10px 20px; color: #fff;">Nhận báo giá</a>
+      </nav>
+
+      <div class="nav-toggle" id="navToggle">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Header -->
+  <section class="terms-header">
+    <div class="container">
+      <h1 id="termsTitle">Điều Khoản <span>Sử Dụng</span></h1>
+      <p id="termsSubtitle">Terms of Use - Phuong Viet Group Company Limited</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="terms-section">
+    <div class="container">
+      <div class="terms-card">
+        
+        <!-- Language Switcher Tabs -->
+        <div class="lang-switcher-container">
+          <button type="button" aria-pressed="true" class="lang-btn active" onclick="switchLanguage('vi')">
+            <span class="flag-icon"><i class="fa-solid fa-flag" style="color: #da251d;"></i></span> Tiếng Việt
+          </button>
+          <button type="button" aria-pressed="false" class="lang-btn" onclick="switchLanguage('en')">
+            <span class="flag-icon"><i class="fa-solid fa-flag" style="color: #00247d;"></i></span> English
+          </button>
+        </div>
+
+        <div class="terms-body">
+          
+<div id="content-vi" lang="vi" class="lang-content active">
+<div class="meta-info"><span><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Cập nhật và có hiệu lực: 29/11/2026</span></div>
+<h2>1. Giới thiệu và chấp nhận điều khoản</h2>
+<p>Các Điều khoản Sử dụng này áp dụng cho website và các ứng dụng di động do <strong>Phuong Viet Group Company Limited</strong> (CÔNG TY TNHH PHƯƠNG VIỆT GROUP, sau đây gọi là “chúng tôi”) cung cấp. Vui lòng đọc kỹ trước khi sử dụng dịch vụ.</p><p>Khi truy cập website hoặc sử dụng ứng dụng, bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng ngừng sử dụng dịch vụ. Nếu sử dụng thay mặt một tổ chức, bạn xác nhận có thẩm quyền chấp nhận các điều khoản cho tổ chức đó. Các giao dịch sản phẩm, báo giá hoặc dịch vụ có thỏa thuận riêng sẽ thực hiện theo thỏa thuận tương ứng.</p>
+<h2>2. Điều kiện và quyền sử dụng</h2>
+<p>Bạn phải đáp ứng yêu cầu độ tuổi được công bố cho từng ứng dụng và có khả năng chấp nhận các điều khoản theo pháp luật áp dụng. Người chưa đủ tuổi tự giao kết cần có sự đồng ý và giám sát của cha mẹ hoặc người giám hộ.</p><p>Chúng tôi cấp cho bạn quyền sử dụng ứng dụng có giới hạn, không độc quyền, không chuyển nhượng cho mục đích cá nhân, phi thương mại, trừ khi có thỏa thuận khác. Bạn chịu trách nhiệm bảo vệ thiết bị, thông tin đăng nhập (nếu có) và các hoạt động do mình thực hiện.</p>
+<h2>3. Tính năng miễn phí, quảng cáo và mua hàng</h2>
+<p>Tùy từng ứng dụng, dịch vụ có thể có tính năng miễn phí, quảng cáo, vật phẩm kỹ thuật số, tính năng trả phí hoặc gói đăng ký. Giá, quyền lợi, thời hạn và điều kiện áp dụng sẽ được hiển thị trước khi bạn xác nhận mua. Không phải tất cả ứng dụng đều cung cấp các hình thức này.</p><p>Thanh toán trong ứng dụng được xử lý qua cửa hàng phân phối tương ứng, chẳng hạn Google Play hoặc Apple App Store. Thuế, xác nhận thanh toán và yêu cầu hoàn tiền tuân theo chính sách của cửa hàng và pháp luật áp dụng. Vật phẩm kỹ thuật số không có giá trị quy đổi thành tiền mặt, trừ khi pháp luật yêu cầu.</p>
+<h2>4. Gói đăng ký tự động gia hạn</h2>
+<ul><li>Nếu ứng dụng cung cấp gói đăng ký, khoản phí được tính vào tài khoản cửa hàng của bạn sau khi xác nhận mua hoặc khi hết thời gian dùng thử, theo thông tin hiển thị tại màn hình mua.</li><li>Gói đăng ký tự động gia hạn trừ khi bạn hủy trước thời điểm gia hạn theo quy định của cửa hàng. Với Apple App Store, hãy hủy ít nhất 24 giờ trước khi kỳ hiện tại kết thúc; với Google Play, hãy hủy trước ngày gia hạn được hiển thị.</li><li>Bạn có thể xem, quản lý hoặc hủy gói đăng ký trong mục đăng ký của tài khoản Google Play hoặc Apple App Store. Gỡ cài đặt ứng dụng không đồng nghĩa với hủy đăng ký.</li><li>Việc hủy thường ngừng lần gia hạn tiếp theo; quyền truy cập còn lại, thời gian dùng thử, thay đổi giá và hoàn tiền tuân theo điều kiện hiển thị khi mua, quy định của cửa hàng và quyền bắt buộc theo pháp luật.</li></ul>
+<h2>5. Các hành vi bị cấm</h2>
+<p>Khi sử dụng dịch vụ, bạn không được:</p><ul><li>Truy cập trái phép vào hệ thống, vượt qua biện pháp xác thực hoặc kiểm tra lỗ hổng khi chưa được cho phép.</li><li>Phát tán mã độc, gửi thư rác, lừa đảo, giả mạo danh tính hoặc làm gián đoạn hoạt động dịch vụ.</li><li>Sao chép, phân phối lại, bán hoặc khai thác phần mềm và nội dung của chúng tôi khi chưa có quyền; dịch ngược phần mềm trừ phạm vi được pháp luật cho phép.</li><li>Dùng công cụ tự động thu thập dữ liệu hoặc nội dung ngoài phạm vi được cho phép.</li><li>Đăng tải nội dung trái pháp luật, xâm phạm bản quyền, quyền riêng tư hoặc quyền hợp pháp của người khác.</li><li>Gian lận giao dịch, thao túng phần thưởng hoặc khuyến khích người khác vi phạm các điều khoản này.</li></ul>
+<h2>6. Quyền sở hữu trí tuệ và nội dung người dùng</h2>
+<p>Phần mềm, thiết kế, thương hiệu và nội dung do chúng tôi cung cấp thuộc quyền sở hữu của Phuong Viet Group Company Limited hoặc bên cấp phép tương ứng. Quyền sử dụng dịch vụ không chuyển giao quyền sở hữu các tài sản này cho bạn.</p><p>Nếu ứng dụng cho phép tải lên hoặc tạo nội dung, bạn giữ các quyền của mình đối với nội dung đó và chịu trách nhiệm có đủ quyền sử dụng. Bạn cho phép chúng tôi xử lý, lưu trữ và hiển thị nội dung trong phạm vi cần thiết để cung cấp tính năng bạn yêu cầu, phù hợp với <a href="privacy-policy.html">Chính sách Bảo mật</a>.</p><p>Để báo cáo vi phạm bản quyền, hãy gửi mô tả tác phẩm, vị trí nội dung bị phản ánh và thông tin liên hệ đến <a href="mailto:info.pvgroup.limited@gmail.com">info.pvgroup.limited@gmail.com</a>. Chúng tôi sẽ xem xét thông báo và có thể gỡ nội dung hoặc hạn chế quyền truy cập khi có căn cứ phù hợp.</p>
+<h2>7. Quyền riêng tư và dịch vụ bên thứ ba</h2>
+<p>Việc xử lý dữ liệu cá nhân được mô tả trong <a href="privacy-policy.html">Chính sách Bảo mật</a>. Một số chức năng có thể sử dụng dịch vụ của bên thứ ba, bao gồm cửa hàng ứng dụng, công cụ phân tích hoặc mạng quảng cáo. Việc sử dụng các dịch vụ đó có thể chịu điều khoản và chính sách riêng của nhà cung cấp.</p><p>Liên kết hoặc quảng cáo bên thứ ba không mặc nhiên thể hiện việc chúng tôi bảo chứng cho nội dung, sản phẩm hay dịch vụ của bên đó.</p>
+<h2>8. Thay đổi, tạm ngừng và chấm dứt dịch vụ</h2>
+<p>Chúng tôi có thể cập nhật tính năng, sửa lỗi hoặc tạm ngừng dịch vụ để bảo trì, bảo vệ an toàn hệ thống hoặc đáp ứng yêu cầu pháp luật. Chúng tôi có thể hạn chế quyền truy cập khi có căn cứ cho thấy việc sử dụng vi phạm các điều khoản này, đồng thời thông báo khi hợp lý và được phép.</p><p>Nếu thay đổi ảnh hưởng đến quyền lợi đã thanh toán, việc xử lý quyền truy cập và hoàn tiền sẽ theo điều kiện mua hàng, chính sách cửa hàng và pháp luật áp dụng. Bạn có thể ngừng sử dụng bất cứ lúc nào và cần hủy riêng các gói đăng ký đang hoạt động.</p>
+<h2>9. Tính sẵn có và trách nhiệm</h2>
+<p>Chúng tôi nỗ lực duy trì dịch vụ nhưng không bảo đảm dịch vụ luôn liên tục, không có lỗi hoặc đáp ứng mọi nhu cầu cụ thể. Bạn nên lưu bản sao nội dung quan trọng và sử dụng dịch vụ phù hợp với hướng dẫn của từng sản phẩm.</p><p>Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm đối với thiệt hại gián tiếp phát sinh từ việc sử dụng dịch vụ. Không nội dung nào trong các điều khoản này loại trừ trách nhiệm không được phép loại trừ hoặc hạn chế các quyền bắt buộc của người tiêu dùng.</p>
+<h2>10. Cập nhật điều khoản và giải quyết vấn đề</h2>
+<p>Chúng tôi có thể sửa đổi các điều khoản này và công bố bản cập nhật cùng ngày hiệu lực tại trang này. Các thay đổi quan trọng sẽ được thông báo bằng phương thức phù hợp khi cần thiết. Việc tiếp tục sử dụng sau ngày hiệu lực thể hiện sự chấp nhận bản cập nhật, trong phạm vi pháp luật cho phép.</p><p>Nếu có khiếu nại hoặc tranh chấp, vui lòng liên hệ để chúng tôi xem xét và tìm giải pháp. Các quyền yêu cầu giải quyết tại cơ quan có thẩm quyền theo pháp luật áp dụng của bạn vẫn được bảo đảm.</p>
+<h2>11. Liên hệ</h2>
+<p>Mọi câu hỏi về các điều khoản này, giao dịch hoặc bản quyền có thể gửi đến:</p><table class="contact-table"><tbody><tr><th scope="row">Tên công ty</th><td><strong>Phuong Viet Group Company Limited</strong><br>CÔNG TY TNHH PHƯƠNG VIỆT GROUP</td></tr><tr><th scope="row">Mã số thuế</th><td>0401958689</td></tr><tr><th scope="row">Email hỗ trợ</th><td><a href="mailto:info.pvgroup.limited@gmail.com">info.pvgroup.limited@gmail.com</a></td></tr></tbody></table>
+</div>
+<div id="content-en" lang="en" class="lang-content">
+<div class="meta-info"><span><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Updated and effective: November 29, 2026</span></div>
+<h2>1. Introduction and acceptance</h2>
+<p>These Terms of Use apply to the website and mobile applications provided by <strong>Phuong Viet Group Company Limited</strong> (“we”, “us” or “our”). Please read them before using our services.</p><p>By accessing our website or using our apps, you agree to these Terms. If you disagree, please stop using the services. If you act for an organization, you confirm that you are authorized to accept these Terms on its behalf. Product orders, quotations and services covered by a separate agreement are subject to that agreement.</p>
+<h2>2. Eligibility and permission to use</h2>
+<p>You must meet the age requirements published for each app and be able to accept these Terms under applicable law. Users who cannot enter into an agreement independently need a parent’s or guardian’s consent and supervision.</p><p>We grant you limited, non-exclusive, non-transferable permission to use our apps for personal, non-commercial purposes unless otherwise agreed. You are responsible for safeguarding your device, any login credentials and your own activities.</p>
+<h2>3. Free features, advertising and purchases</h2>
+<p>Depending on the app, services may include free features, advertising, digital items, paid features or subscriptions. The price, benefits, duration and applicable conditions are displayed before you confirm a purchase. These offerings are not available in every app.</p><p>In-app payments are processed by the relevant distribution platform, such as Google Play or the Apple App Store. Taxes, payment confirmation and refund requests follow the platform’s policies and applicable law. Digital items cannot be redeemed for cash unless required by law.</p>
+<h2>4. Auto-renewing subscriptions</h2>
+<ul><li>Where an app offers subscriptions, charges are made to your store account upon purchase confirmation or at the end of a trial, as disclosed on the purchase screen.</li><li>Subscriptions renew automatically unless canceled before the renewal deadline specified by your store. For the Apple App Store, cancel at least 24 hours before the current period ends; for Google Play, cancel before the displayed renewal date.</li><li>You can view, manage or cancel a subscription in your Google Play or Apple App Store account’s subscription settings. Uninstalling an app does not cancel a subscription.</li><li>Cancellation generally stops the next renewal. Remaining access, trial periods, price changes and refunds follow the terms disclosed at purchase, store rules and mandatory legal rights.</li></ul>
+<h2>5. Prohibited conduct</h2>
+<p>You must not:</p><ul><li>Access systems without authorization, bypass authentication or test vulnerabilities without permission.</li><li>Distribute malware, send spam, engage in phishing or impersonation, or disrupt the services.</li><li>Copy, redistribute, sell or exploit our software or content without permission, or reverse engineer software except where permitted by law.</li><li>Use automated tools to collect data or content beyond the scope we permit.</li><li>Submit unlawful content or infringe copyright, privacy or other rights.</li><li>Commit payment fraud, manipulate rewards or encourage others to violate these Terms.</li></ul>
+<h2>6. Intellectual property and user content</h2>
+<p>The software, designs, branding and content we provide belong to Phuong Viet Group Company Limited or the relevant licensors. Permission to use the services does not transfer ownership of those materials to you.</p><p>If an app allows you to upload or create content, you retain your rights in that content and are responsible for having the necessary permissions. You authorize us to process, store and display it only as needed to provide the features you request, consistent with our <a href="privacy-policy.html">Privacy Policy</a>.</p><p>To report copyright infringement, email a description of the work, the location of the reported content and your contact details to <a href="mailto:info.pvgroup.limited@gmail.com">info.pvgroup.limited@gmail.com</a>. We will review the notice and may remove content or restrict access where appropriate grounds exist.</p>
+<h2>7. Privacy and third-party services</h2>
+<p>Our <a href="privacy-policy.html">Privacy Policy</a> describes how personal data is handled. Some features may rely on third-party services, including app stores, analytics tools or advertising networks. Use of those services may be subject to their providers’ separate terms and policies.</p><p>A third-party link or advertisement does not by itself mean that we endorse its content, products or services.</p>
+<h2>8. Service changes, suspension and termination</h2>
+<p>We may update features, fix errors or temporarily suspend services for maintenance, system safety or legal requirements. We may restrict access where there are reasonable grounds to believe these Terms have been breached, providing notice when reasonable and permitted.</p><p>If a change affects paid benefits, access and refunds will be handled under the purchase terms, store policies and applicable law. You may stop using the services at any time and must separately cancel any active subscriptions.</p>
+<h2>9. Availability and responsibility</h2>
+<p>We work to maintain our services but cannot promise uninterrupted or error-free operation or suitability for every specific need. Keep copies of important content and follow the instructions for each product.</p><p>To the extent permitted by law, we are not responsible for indirect losses arising from use of the services. Nothing in these Terms excludes liability that cannot legally be excluded or limits mandatory consumer rights.</p>
+<h2>10. Changes to these Terms and resolving concerns</h2>
+<p>We may revise these Terms and publish the updated version and effective date on this page. Material changes will be communicated appropriately where necessary. Continuing to use the services after the effective date indicates acceptance of the update to the extent permitted by law.</p><p>If you have a complaint or dispute, contact us so we can review it and seek a resolution. Your rights to seek a remedy through the competent authorities under applicable law remain unaffected.</p>
+<h2>11. Contact us</h2>
+<p>For questions about these Terms, purchases or copyright, contact:</p><table class="contact-table"><tbody><tr><th scope="row">Company name</th><td><strong>Phuong Viet Group Company Limited</strong><br>CÔNG TY TNHH PHƯƠNG VIỆT GROUP</td></tr><tr><th scope="row">Tax code</th><td>0401958689</td></tr><tr><th scope="row">Support email</th><td><a href="mailto:info.pvgroup.limited@gmail.com">info.pvgroup.limited@gmail.com</a></td></tr></tbody></table>
+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="color: #fff; margin-bottom: 20px;">
+            <div class="logo-container">
+              <img src="https://logo.trangvangvietnam.com/L39577145700.gif" alt="Phương Việt Group Logo">
+            </div>
+            PHƯƠNG VIỆT <span>GROUP</span>
+          </a>
+          <p style="font-size: 0.9rem; margin-bottom: 24px; line-height: 1.7;">
+            Công Ty TNHH Phương Việt Group - Đơn vị sản xuất và cung ứng các sản phẩm làm lạnh công nghiệp từ CO2 tinh khiết hàng đầu Việt Nam. Chất lượng tối ưu, đảm bảo không đứt chuỗi cung ứng lạnh.
+          </p>
+          <div class="top-social">
+            <a href="https://www.facebook.com/pvgroup/" target="_blank" style="width: 40px; height: 40px; background: rgba(255,255,255,0.05); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff;"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://zalo.me/0924711789" target="_blank" style="width: 40px; height: 40px; background: rgba(255,255,255,0.05); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff;"><i class="fa-solid fa-comment-dots"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Liên kết nhanh</h5>
+          <ul>
+            <li><a href="index.html#about">Về Phương Việt</a></li>
+            <li><a href="index.html#products">Sản phẩm phân phối</a></li>
+            <li><a href="index.html#solutions">Ứng dụng giải pháp</a></li>
+            <li><a href="index.html#why-us">Thế mạnh cạnh tranh</a></li>
+            <li><a href="index.html#contact">Hệ thống chi nhánh</a></li>
+            <li><a href="privacy-policy.html">Chính sách bảo mật</a></li>
+            <li><a href="terms-of-use.html">Điều khoản sử dụng</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Sản phẩm chủ lực</h5>
+          <ul>
+            <li><a href="index.html#products">Túi đá gel 500g</a></li>
+            <li><a href="index.html#products">Đá gel hộp nhựa 600g</a></li>
+            <li><a href="index.html#products">Đá khô CO2 Block</a></li>
+            <li><a href="index.html#products">Đá sợi pellets 3mm</a></li>
+            <li><a href="index.html#products">Máy phun đá khô CO2</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Đăng ký nhận bảng giá</h5>
+          <p style="font-size: 0.85rem; margin-bottom: 15px; line-height: 1.6;">Nhận cập nhật bảng giá sỉ và các đợt khuyến mãi đại lý định kỳ từ Phương Việt.</p>
+          <form onsubmit="event.preventDefault(); alert('Cảm ơn! Email của bạn đã được đăng ký.');" style="display: flex; gap: 8px;">
+            <input type="email" placeholder="Email của bạn..." style="padding: 10px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.15); background: rgba(255,255,255,0.05); color: #fff; width: 100%; font-size: 0.85rem;" required>
+            <button class="btn btn-primary" style="padding: 10px 16px;"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Bản quyền thuộc về CÔNG TY TNHH PHƯƠNG VIỆT GROUP. Bảo lưu mọi quyền. Tax Code: 0401958689</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Desktop Premium Contact Widget (Floating) -->
+  <div class="contact-widget-container">
+    <a href="https://zalo.me/0924711789" target="_blank" class="widget-btn zalo" aria-label="Chat Zalo">
+      <i class="fa-solid fa-comment-dots"></i>
+      <span>Chat Zalo ngay</span>
+    </a>
+    <a href="tel:0924711789" class="widget-btn phone" aria-label="Gọi điện thoại">
+      <i class="fa-solid fa-phone"></i>
+      <span>Gọi hotline tư vấn</span>
+    </a>
+  </div>
+
+  <!-- Mobile Premium Contact Sticky Bar -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:0924711789" class="mobile-bottom-btn phone-btn">
+      <i class="fa-solid fa-phone-volume"></i>
+      <span>Gọi ngay</span>
+    </a>
+    <a href="https://zalo.me/0924711789" target="_blank" class="mobile-bottom-btn zalo-btn">
+      <i class="fa-solid fa-comment-dots"></i>
+      <span>Zalo sỉ lẻ</span>
+    </a>
+    <a href="index.html#contact" class="mobile-bottom-btn">
+      <i class="fa-solid fa-envelope-open-text"></i>
+      <span>Báo giá</span>
+    </a>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Mobile navigation toggle
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    // Close mobile nav when clicking on navigation link
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+
+    // Header scroll background change
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('mainHeader');
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    // Keep the document language and button state in sync with visible content.
+    function switchLanguage(lang) {
+      const english = lang === 'en';
+      document.documentElement.lang = english ? 'en' : 'vi';
+      document.querySelectorAll('.lang-btn').forEach((button, index) => {
+        const selected = index === (english ? 1 : 0);
+        button.classList.toggle('active', selected);
+        button.setAttribute('aria-pressed', String(selected));
+      });
+      document.querySelectorAll('.lang-content').forEach(content => {
+        content.classList.toggle('active', content.id === `content-${english ? 'en' : 'vi'}`);
+      });
+      document.getElementById('termsTitle').innerHTML = english ? 'Terms <span>of Use</span>' : 'Điều Khoản <span>Sử Dụng</span>';
+      document.getElementById('termsSubtitle').textContent = 'Phuong Viet Group Company Limited';
+      document.title = english ? 'Terms of Use - Phuong Viet Group Company Limited' : 'Điều Khoản Sử Dụng (Terms of Use) - Phuong Viet Group Company Limited';
+      const url = new URL(window.location.href);
+      if (english) url.searchParams.set('lang', 'en');
+      else url.searchParams.delete('lang');
+      window.history.replaceState(null, '', url);
+    }
+    switchLanguage(new URLSearchParams(window.location.search).get('lang') === 'en' ? 'en' : 'vi');
+
+  </script>
+</body>
+</html>
